@@ -1,0 +1,17 @@
+from build.building import *
+
+
+PROJECT_MAIN_SRCS = [
+                    'main.c',
+                    'app_adv.c',
+                    'app_sec.c',
+                    'app_common.c',
+                    'app_conn.c',
+                    'app_gatt_client.c',
+                    'app_scan.c',
+                    'app_shell.c',
+                    ]
+
+group = DefineGroup(name='main', srcs=PROJECT_MAIN_SRCS, incs=None)
+
+Return('group')
